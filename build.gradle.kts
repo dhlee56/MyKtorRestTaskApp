@@ -25,4 +25,7 @@ dependencies {
 
     testImplementation(kotlin("test"))
     testImplementation(ktorLibs.server.testHost)
+    testImplementation(ktorLibs.client.contentNegotiation)
+    testImplementation("com.jayway.jsonpath:json-path:2.9.0")
+
 }

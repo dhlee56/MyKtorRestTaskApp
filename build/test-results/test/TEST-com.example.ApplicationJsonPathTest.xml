@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ApplicationJsonPathTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-08-27T01:30:52.766Z" hostname="mountainview" time="0.63">
+  <properties/>
+  <testcase name="tasksCanBeFoundByPriority" classname="com.example.ApplicationJsonPathTest" time="0.628"/>
+  <system-out><![CDATA[2026-08-27 10:30:53.234 [DefaultDispatcher-worker-2 @call-context#3] INFO  io.ktor.test - No ktor.deployment.watch patterns specified, automatic reload is not active.
+2026-08-27 10:30:53.286 [DefaultDispatcher-worker-2 @call-context#3] INFO  io.ktor.test - Application started in 0.06 seconds.
+2026-08-27 10:30:53.288 [DefaultDispatcher-worker-3 @coroutine#5] INFO  io.ktor.test - Responding at http://localhost:80
+2026-08-27 10:30:53.295 [DefaultDispatcher-worker-3 @coroutine#5] INFO  io.ktor.test - Responding at https://localhost:443
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
